@@ -55,7 +55,7 @@ Keduanya boleh digabung: berkas di `suara/` menggantikan kalimat bernomor sama d
 
 **05 · Narator** (prihatin, tidak menghakimi)
 ```text
-[gently] Suatu malam, kucing-kucing lain menertawakan pertanyaannya.
+[gently] Suatu malam, Tanya bertanya lagi. [sadly] Kucing-kucing lain malah menertawakannya.
 ```
 
 **06 · Narator** (iba, makin pelan)
@@ -159,7 +159,7 @@ Keduanya boleh digabung: berkas di `suara/` menggantikan kalimat bernomor sama d
 
 **23 · Bubu** (mengaku pelan, tulus)
 ```text
-[softly] Aku juga punya pertanyaan, Tanya. [shyly] Tetapi, aku selalu malu.
+[softly] Tanya, aku juga ingin bertanya. [shyly] Tetapi, aku selalu malu.
 ```
 
 **24 · Tanya** (menenangkan, menarik napas, lalu lantang dan berani)
@@ -181,7 +181,7 @@ Keduanya boleh digabung: berkas di `suara/` menggantikan kalimat bernomor sama d
 
 **27 · Kakek Pintu** (hangat, seperti membuka rahasia)
 ```text
-[warmly] Malam itu gelap, supaya semua pintu ini terlihat.
+[warmly] Malam harus gelap, supaya semua pintu ini terlihat.
 ```
 
 **28 · Tanya** (takjub, hampir berbisik)
@@ -193,10 +193,10 @@ Keduanya boleh digabung: berkas di `suara/` menggantikan kalimat bernomor sama d
 
 **29 · Narator** (tenang, suasana menjelang tidur)
 ```text
-[warmly] Malam berikutnya, semua kucing duduk di atap. Semua ekornya melengkung.
+[warmly] Malam berikutnya, semua kucing duduk di atap. Ekor mereka melengkung, seperti tanda tanya.
 ```
 
-**30 · Narator** (lembut, lambat, beri jeda sebelum kalimat terakhir)
+**30 · Narator** (lembut dan lambat, beri jeda setelah "ya")
 ```text
-[softly] Sebab, setiap pertanyaan adalah kunci. [tenderly] Dan dunia ini, penuh dengan pintu.
+[tenderly] Jangan malu bertanya, ya. [softly] Setiap pertanyaan adalah kunci, dan dunia ini penuh dengan pintu.
 ```
