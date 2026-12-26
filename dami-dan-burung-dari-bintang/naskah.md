@@ -18,180 +18,149 @@ Keduanya boleh digabung: berkas di `suara/` menggantikan kalimat bernomor sama d
 
 ## Pemeran
 
-| Tokoh | Karakter suara | Nomor |
-|---|---|---|
-| **Narator** | Hangat dan tenang, seperti orang tua membacakan dongeng sebelum tidur | 01, 02, 03, 05, 09, 11, 12, 14, 15, 17, 20, 22, 23, 25, 27, 29 |
-| **Dami** | Boneka jerami, anak laki-laki yang polos, lembut, dan sedikit kikuk | 06, 08, 10, 13, 16, 21, 24 |
-| **Sriti** | Burung layang-layang kecil, anak perempuan yang lincah, ceria, dan penyayang | 04, 07, 26, 28 |
-| **Nenek Lumbung** | Lumbung padi yang sangat tua, suaranya rendah, pelan, dan menenangkan seperti nenek sendiri | 18, 19 |
+- **Narator:** Hangat dan tenang, seperti orang tua membacakan dongeng sebelum tidur. Nomor 01, 02, 03, 05, 09, 11, 12, 14, 15, 17, 20, 22, 23, 25, 27, 29.
+- **Dami:** Boneka jerami, anak laki-laki yang polos, lembut, dan sedikit kikuk. Nomor 06, 08, 10, 13, 16, 21, 24.
+- **Sriti:** Burung layang-layang kecil, anak perempuan yang lincah, ceria, dan penyayang. Nomor 04, 07, 26, 28.
+- **Nenek Lumbung:** Lumbung padi yang sangat tua, suaranya rendah, pelan, dan menenangkan seperti nenek sendiri. Nomor 18, 19.
 
 ---
 
 ## 1. Judul
 
 **01 · Narator** (mengundang, hangat)
-```text
-[warmly] Dami, dan Burung dari Bintang.
-```
+
+> [warmly] Dami, dan Burung dari Bintang.
 
 ## 2. Penjaga sawah
 
 **02 · Narator** (tenang, membuka cerita)
-```text
-[warmly] Di tengah sawah keemasan, berdirilah Dami, si boneka jerami.
-```
+
+> [warmly] Di tengah sawah keemasan, berdirilah Dami, si boneka jerami.
 
 **03 · Narator** (jenaka, menggantung di akhir)
-```text
-[playfully] Tugasnya mengusir burung. Tetapi, burung yang satu ini...
-```
+
+> [playfully] Tugasnya mengusir burung. Tetapi, burung yang satu ini...
 
 **04 · Sriti** (riang, tanpa rasa takut)
-```text
-[cheerfully] Halo! Topimu nyaman sekali!
-```
+
+> [cheerfully] Halo! Topimu nyaman sekali!
 
 ## 3. Di bawah satu topi
 
 **05 · Narator** (hangat, seperti mengenang)
-```text
-[gently] Sejak itu, mereka selalu bersama. Saat hujan, Sriti berteduh di bawah topi Dami.
-```
+
+> [gently] Sejak itu, mereka selalu bersama. Saat hujan, Sriti berteduh di bawah topi Dami.
 
 **06 · Dami** (tertawa kecil karena geli)
-```text
-[giggles] Hihihi, sayapmu geli!
-```
+
+> [giggles] Hihihi, sayapmu geli!
 
 ## 4. Musim berganti
 
 **07 · Sriti** (pelan, berat mengatakannya)
-```text
-[softly] Dami, musim berganti. Besok aku harus terbang ke negeri yang hangat.
-```
+
+> [softly] Dami, musim berganti. Besok aku harus terbang ke negeri yang hangat.
 
 **08 · Dami** (kaget, lalu memohon pelan)
-```text
-[sadly] Jauh? [softly] Jangan pergi...
-```
+
+> [sadly] Jauh? [softly] Jangan pergi...
 
 ## 5. Tempat yang kosong
 
 **09 · Narator** (lembut)
-```text
-[softly] Pagi pun tiba. Sriti terbang bersama kawan-kawannya.
-```
+
+> [softly] Pagi pun tiba. Sriti terbang bersama kawan-kawannya.
 
 **10 · Dami** (berseru dari jauh)
-```text
-[calling out] Sriti! Tunggu!
-```
+
+> [calling out] Sriti! Tunggu!
 
 **11 · Narator** (makin lama makin pelan)
-```text
-[sadly] Makin jauh, makin kecil, lalu hilang. Di langit, tinggal satu tempat kosong.
-```
+
+> [sadly] Makin jauh, makin kecil, lalu hilang. Di langit, tinggal satu tempat kosong.
 
 ## 6. Yang terbang hanya topinya
 
 **12 · Narator** (jenaka, bersemangat)
-```text
-[playfully] Dami ingin menyusul. Ia mengepakkan tangan jeraminya kuat-kuat.
-```
+
+> [playfully] Dami ingin menyusul. Ia mengepakkan tangan jeraminya kuat-kuat.
 
 **13 · Dami** (mengambil ancang-ancang, lalu berseru)
-```text
-[determined] Satu, dua, tiga... [excitedly] terbang!
-```
+
+> [determined] Satu, dua, tiga... [excitedly] terbang!
 
 **14 · Narator** (menahan tawa)
-```text
-[chuckles] Yang terbang hanya topinya.
-```
+
+> [chuckles] Yang terbang hanya topinya.
 
 ## 7. Sawah yang sepi
 
 **15 · Narator** (iba, sangat pelan)
-```text
-[sadly] Padi sudah dipanen. Sawah menjadi sepi.
-```
+
+> [sadly] Padi sudah dipanen. Sawah menjadi sepi.
 
 **16 · Dami** (lirih, hampir menangis)
-```text
-[sadly] Di mana-mana, hanya ada tempat kosong.
-```
+
+> [sadly] Di mana-mana, hanya ada tempat kosong.
 
 ## 8. Nenek Lumbung
 
 **17 · Narator** (lembut, seperti cahaya yang masuk)
-```text
-[gently] Lalu, Nenek Lumbung membuka pintunya.
-```
+
+> [gently] Lalu, Nenek Lumbung membuka pintunya.
 
 **18 · Nenek Lumbung** (rendah, pelan, dan hangat)
-```text
-[warmly] Lihat, Cu. Panen sudah lewat, tetapi padinya kusimpan.
-```
+
+> [warmly] Lihat, Cu. Panen sudah lewat, tetapi padinya kusimpan.
 
 **19 · Nenek Lumbung** (penuh kasih, bertanya pelan)
-```text
-[tenderly] Hatimu juga lumbung. Apa yang kamu simpan di sana?
-```
+
+> [tenderly] Hatimu juga lumbung. Apa yang kamu simpan di sana?
 
 ## 9. Butir-butir kenangan
 
 **20 · Narator** (berbisik, hening)
-```text
-[softly] Dami memejamkan mata. Satu per satu, kenangannya menyala.
-```
+
+> [softly] Dami memejamkan mata. Satu per satu, kenangannya menyala.
 
 **21 · Dami** (mengenang satu per satu, makin tersenyum)
-```text
-[fondly] Tawanya... Hujannya... Hari pertama di topiku...
-```
+
+> [fondly] Tawanya... Hujannya... Hari pertama di topiku...
 
 ## 10. Seluas langit
 
 **22 · Narator** (takjub, makin naik)
-```text
-[in awe] Butir-butir cahaya itu terbang, mengisi tempat yang kosong.
-```
+
+> [in awe] Butir-butir cahaya itu terbang, mengisi tempat yang kosong.
 
 **23 · Narator** (meledak gembira)
-```text
-[joyfully] Dan di sanalah Sriti, seluas langit, terbuat dari bintang!
-```
+
+> [joyfully] Dan di sanalah Sriti, seluas langit, terbuat dari bintang!
 
 **24 · Dami** (berseru sambil tersenyum dan terharu)
-```text
-[tearfully, happily] Sriti! Aku rindu kamu!
-```
+
+> [tearfully, happily] Sriti! Aku rindu kamu!
 
 ## 11. Bintang yang sama
 
 **25 · Narator** (lembut dan tenang)
-```text
-[gently] Jauh di seberang laut, Sriti menatap bintang yang sama.
-```
+
+> [gently] Jauh di seberang laut, Sriti menatap bintang yang sama.
 
 **26 · Sriti** (berbisik, tersenyum)
-```text
-[softly] Aku juga rindu kamu, Dami.
-```
+
+> [softly] Aku juga rindu kamu, Dami.
 
 ## 12. Sayap yang pulang
 
 **27 · Narator** (cerah, penuh harapan)
-```text
-[warmly] Musim berganti lagi. Padi menghijau, dan sepasang sayap kecil pulang.
-```
+
+> [warmly] Musim berganti lagi. Padi menghijau, dan sepasang sayap kecil pulang.
 
 **28 · Sriti** (riang, sama seperti pertama kali)
-```text
-[cheerfully] Halo! Topimu masih nyaman!
-```
+
+> [cheerfully] Halo! Topimu masih nyaman!
 
 **29 · Narator** (hangat, pesan cerita, sangat pelan)
-```text
-[tenderly] Yang jauh di mata, tetap dekat, kalau kita simpan di hati.
-```
+
+> [tenderly] Yang jauh di mata, tetap dekat, kalau kita simpan di hati.
