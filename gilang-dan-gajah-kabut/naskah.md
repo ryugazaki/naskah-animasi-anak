@@ -81,7 +81,7 @@ Keduanya boleh digabung: berkas di `suara/` menggantikan kalimat bernomor sama d
 
 **12 · Gilang** (terbata-bata, lalu asal menjawab terlalu keras)
 
-> [nervously] Eh... sebesar... [excitedly] rumah!
+> [nervously] Eh, eh... sebesar... [excitedly] rumah!
 
 ## 6. Jembatan gantung
 
@@ -153,17 +153,17 @@ Keduanya boleh digabung: berkas di `suara/` menggantikan kalimat bernomor sama d
 
 **27 · Embun** (gembira, sama sekali tidak takut)
 
-> [joyfully] Kak Gilang! [giggles] Ternyata dari tadi kita dekat sekali!
+> [joyfully] Kak Gilang! [giggles] Ternyata tadi kita dekat sekali!
 
 **28 · Ibu** (sangat lembut, sambil memeluk)
 
-> [tenderly] Ibu tidak marah. Terima kasih sudah jujur, Nak.
+> [tenderly] Ibu tidak marah. Terima kasih sudah jujur ya, Nak.
 
 ## 12. Penutup
 
 **29 · Narator** (tenang dan lega; tersenyum saat menyebut "penyok")
 
-> [warmly] Gong itu ditemukan. Sedikit penyok, tetapi suaranya tetap jernih.
+> [warmly] Gong ditemukan. Sedikit penyok, tetapi suaranya tetap jernih.
 
 **30 · Narator** (lembut dan lambat, langsung kepada anak yang mendengarkan)
 

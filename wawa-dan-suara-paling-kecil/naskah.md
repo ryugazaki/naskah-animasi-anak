@@ -144,7 +144,7 @@ Keduanya boleh digabung: berkas di `suara/` menggantikan kalimat bernomor sama d
 
 **25 · Narator** (takjub; "mekar" dilebarkan)
 
-> [in awe] Bunga wijayakusuma mekar, hanya satu malam dalam setahun!
+> [in awe] Bunga wijayakusuma mekar, hanya satu malam dalam satu tahun!
 
 **26 · Narator** (puncak cerita, lapang dan bahagia)
 
