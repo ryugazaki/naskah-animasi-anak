@@ -61,7 +61,7 @@ Keduanya boleh digabung: berkas di `suara/` menggantikan kalimat bernomor sama d
 
 **08 · Cimi** (teredam, dari jauh, seperti tertutup selimut)
 
-> [muffled] Kwek! Di sini, Binto! Di paling bawah!
+> [muffled] Kwek! Di sini, Binto! Paling bawah!
 
 ## 4. Tumpukan yang bersin
 
@@ -71,15 +71,15 @@ Keduanya boleh digabung: berkas di `suara/` menggantikan kalimat bernomor sama d
 
 **10 · Grumbul** (bersin raksasa yang lucu)
 
-> [sneezes] Ha... ha... hacih!
+> [sneezes] Ho... ho... hacih!
 
 **11 · Binto** (kaget, lalu penasaran)
 
-> [gasps] Aaa! Kamu siapa?
+> [gasps] Oh! Kamu siapa?
 
 **12 · Grumbul** (besar, ramah, geli sendiri)
 
-> [chuckles] Aku Grumbul! Aku tumbuh setiap kamu bilang, nanti saja.
+> [chuckles] Hahaha! Aku Grumbul! Aku tumbuh setiap kamu bilang, nanti saja.
 
 ## 5. Lembah selimut
 
@@ -113,7 +113,7 @@ Keduanya boleh digabung: berkas di `suara/` menggantikan kalimat bernomor sama d
 
 **19 · Binto** (mengeluh, lelah)
 
-> [groans] Aduh, semuanya tercampur!
+> [groans] Aduh, semuanya pecah tercampur!
 
 ## 8. Gua kotak yang gelap
 
@@ -143,7 +143,7 @@ Keduanya boleh digabung: berkas di `suara/` menggantikan kalimat bernomor sama d
 
 **25 · Narator** (berirama, makin gembira)
 
-> [joyfully] Satu lagi, lalu satu lagi. Merah, kuning, hijau, biru, semuanya pulang!
+> [joyfully] Satu lagi, lalu satu lagi! Merah! Kuning! Hijau! Biru! Semuanya pulang!
 
 **26 · Cimi** (melonjak kegirangan)
 
@@ -161,4 +161,4 @@ Keduanya boleh digabung: berkas di `suara/` menggantikan kalimat bernomor sama d
 
 **29 · Narator** (sangat lembut dan hangat)
 
-> [tenderly] Setiap barang punya rumah, dan merapikannya cukup dimulai dari satu.
+> [tenderly] Setiap barang punya rumah, dan merapikannya cukup mulai dari satu.
