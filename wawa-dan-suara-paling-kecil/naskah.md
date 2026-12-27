@@ -38,7 +38,7 @@ Keduanya boleh digabung: berkas di `suara/` menggantikan kalimat bernomor sama d
 
 **03 · Wawa** (sekeras dan seriang mungkin, seperti bernyanyi)
 
-> [joyfully] Selamat pagi, hutan! [excitedly] Wa-wa-waaa!
+> [joyfully] Selamat pagi, hutan!
 
 ## 3. Uli mau bercerita
 
