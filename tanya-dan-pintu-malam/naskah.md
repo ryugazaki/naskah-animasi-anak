@@ -165,6 +165,6 @@ Keduanya boleh digabung: berkas di `suara/` menggantikan kalimat bernomor sama d
 
 > [warmly] Malam berikutnya, semua kucing duduk di atap. Ekor mereka melengkung, seperti tanda tanya.
 
-**30 · Narator** (lembut dan lambat, beri jeda setelah "ya")
+**30 · Narator** (hangat, langsung kepada penonton, pesannya jelas dan pelan)
 
-> [tenderly] Jangan malu bertanya, ya. [softly] Setiap pertanyaan adalah kunci, dan dunia ini penuh dengan pintu.
+> [warmly] Teman-teman, jangan malu bertanya, ya. [tenderly] Setiap pertanyaan adalah kunci, dan dunia ini penuh dengan pintu.

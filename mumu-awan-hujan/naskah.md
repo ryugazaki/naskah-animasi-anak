@@ -145,6 +145,6 @@ Keduanya boleh digabung: berkas di `suara/` menggantikan kalimat bernomor sama d
 
 > [warmly] Sejak hari itu, Mumu tidak takut lagi menurunkan hujan.
 
-**26 · Narator** (lembut dan lambat; pesan cerita)
+**26 · Narator** (hangat, langsung kepada penonton, pesannya jelas dan pelan)
 
-> [softly] Karena kadang-kadang, setelah air mata jatuh, [tenderly] hal-hal indah mulai tumbuh.
+> [warmly] Teman-teman, kalau sedih, menangis itu boleh, ya. [tenderly] Setelah air mata jatuh, hal-hal indah mulai tumbuh.

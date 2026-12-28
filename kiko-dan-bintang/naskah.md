@@ -155,6 +155,6 @@ Keduanya boleh digabung: berkas di `suara/` menggantikan kalimat bernomor sama d
 
 > [warmly] Sejak malam itu, ada satu bintang yang selalu berkedip untuk Kiko.
 
-**28 · Narator** (lembut, lambat, berhenti sejenak setelah "tahu")
+**28 · Narator** (hangat, langsung kepada penonton, pesannya jelas dan pelan)
 
-> [softly] Dan Kiko pun tahu. [tenderly] Cahaya sekecil apa pun, bisa menunjukkan jalan pulang.
+> [warmly] Teman-teman, jangan merasa kecil, ya. [tenderly] Kebaikan sekecil apa pun bisa menjadi cahaya bagi orang lain.

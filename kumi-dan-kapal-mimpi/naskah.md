@@ -151,6 +151,6 @@ Keduanya boleh digabung: berkas di `suara/` menggantikan kalimat bernomor sama d
 
 > [whispers] Selamat tidur, Kumi.
 
-**27 · Narator** (sangat lembut dan lambat, seperti menidurkan)
+**27 · Narator** (hangat, langsung kepada penonton, pesannya jelas dan pelan)
 
-> [tenderly] Memejamkan mata bukan akhir bermain. Di sanalah mimpi mulai berlayar.
+> [warmly] Teman-teman, tidurlah tepat waktu, ya. [tenderly] Tubuhmu perlu istirahat, dan mimpi indah sudah menunggu.

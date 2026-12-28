@@ -157,6 +157,6 @@ Keduanya boleh digabung: berkas di `suara/` menggantikan kalimat bernomor sama d
 
 > [warmly] Sejak malam itu, raksasa di dinding batu punya banyak teman.
 
-**28 · Narator** (lembut dan lambat; berhenti sebentar sebelum "makin kecil")
+**28 · Narator** (hangat, langsung kepada penonton, pesannya jelas dan pelan)
 
-> [tenderly] Rasa takut itu seperti bayangan. Makin didekati, makin kecil.
+> [warmly] Teman-teman, beranilah menghadapi rasa takut, ya. [tenderly] Seperti bayangan, makin didekati, makin kecil.

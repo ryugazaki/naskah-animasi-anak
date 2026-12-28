@@ -165,6 +165,6 @@ Keduanya boleh digabung: berkas di `suara/` menggantikan kalimat bernomor sama d
 
 > [warmly] Sejak itu, setiap kali Titik cegukan, semua menunggu bintang baru.
 
-**30 · Narator** (lembut dan lambat, suasana menjelang tidur)
+**30 · Narator** (hangat, langsung kepada penonton, pesannya jelas dan pelan)
 
-> [tenderly] Sebab kesalahan kecil, bisa menjadi awal dari sesuatu yang indah.
+> [warmly] Teman-teman, jangan takut salah, ya. [tenderly] Dari kesalahan, kita bisa belajar membuat sesuatu yang indah.

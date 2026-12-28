@@ -151,6 +151,6 @@ Keduanya boleh digabung: berkas di `suara/` menggantikan kalimat bernomor sama d
 
 > [excitedly] Nanti, Ayah! Ayo naik, kapalnya mau berangkat!
 
-**27 · Narator** (sangat lembut dan hangat)
+**27 · Narator** (hangat, langsung kepada penonton, pesannya jelas dan pelan)
 
-> [tenderly] Saat tidak ada apa-apa, di situlah khayalanmu mulai menyala.
+> [warmly] Teman-teman, kalau bosan, jangan mengeluh, ya. [tenderly] Pakai khayalanmu, dan hal biasa pun akan menyala!

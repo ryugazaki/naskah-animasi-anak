@@ -145,6 +145,6 @@ Keduanya boleh digabung: berkas di `suara/` menggantikan kalimat bernomor sama d
 
 > [warmly] Sejak malam itu, Oka tidak lagi mengurung bulan. Ia memandangnya bersama-sama.
 
-**25 · Narator** (lembut, lambat, menutup cerita)
+**25 · Narator** (hangat, langsung kepada penonton, pesannya jelas dan pelan)
 
-> [tenderly] Yang indah tidak perlu dikurung. Biarkan ia bebas, supaya indahnya untuk semua.
+> [warmly] Teman-teman, jangan serakah, ya. [tenderly] Yang indah akan makin indah kalau dinikmati bersama-sama.

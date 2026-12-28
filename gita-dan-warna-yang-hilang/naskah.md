@@ -153,6 +153,6 @@ Keduanya boleh digabung: berkas di `suara/` menggantikan kalimat bernomor sama d
 
 > [gently] Sekarang Gita masih suka berganti warna. [playfully] Tetapi hanya untuk bermain.
 
-**27 · Narator** (lembut dan lambat, langsung kepada anak yang mendengarkan)
+**27 · Narator** (hangat, langsung kepada penonton, pesannya jelas dan pelan)
 
-> [tenderly] Sebab untuk disayangi, kamu cukup menjadi dirimu sendiri.
+> [warmly] Teman-teman, tidak perlu meniru orang lain, ya. [tenderly] Kamu disayangi karena menjadi dirimu sendiri.

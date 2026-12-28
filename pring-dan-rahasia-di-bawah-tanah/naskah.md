@@ -165,6 +165,6 @@ Keduanya boleh digabung: berkas di `suara/` menggantikan kalimat bernomor sama d
 
 > [chuckles] Pelan-pelan saja. [tenderly] Sekarang, kamu sedang tumbuh ke bawah dulu.
 
-**30 · Narator** (pelan dan lembut, langsung kepada anak yang mendengarkan)
+**30 · Narator** (hangat, langsung kepada penonton, pesannya jelas dan pelan)
 
-> [softly] Setiap anak tumbuh pada waktunya sendiri.
+> [warmly] Teman-teman, jangan membandingkan dirimu dengan yang lain, ya. [tenderly] Setiap anak tumbuh pada waktunya sendiri.

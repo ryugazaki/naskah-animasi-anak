@@ -163,6 +163,6 @@ Keduanya boleh digabung: berkas di `suara/` menggantikan kalimat bernomor sama d
 
 > [chuckles] Boleh. Asal mandi lagi.
 
-**30 · Narator** (sangat lembut dan hangat)
+**30 · Narator** (hangat, langsung kepada penonton, pesannya jelas dan pelan)
 
-> [tenderly] Kotoran boleh hanyut, tetapi cerita harimu selalu tinggal.
+> [warmly] Teman-teman, rajinlah mandi, ya. [tenderly] Kotorannya hanyut, tubuhmu sehat, dan cerita serumu tetap tinggal.

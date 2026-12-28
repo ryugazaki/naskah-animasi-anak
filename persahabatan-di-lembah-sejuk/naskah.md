@@ -163,8 +163,8 @@ Keduanya boleh digabung: berkas di `suara/` menggantikan kalimat bernomor sama d
 
 **29 · Narator** (tenang, suasana menjelang tidur)
 
-> [warmly] Sejak saat itu, mereka menjadi sahabat.
+> [warmly] Sejak saat itu, mereka menjadi sahabat, dan lembah semakin indah karena semua hidup damai.
 
-**30 · Narator** (lembut dan lambat; berhenti sejenak setelah "indah")
+**30 · Narator** (hangat, langsung kepada penonton, pesannya jelas dan pelan)
 
-> [tenderly] Lembah yang sejuk semakin indah, karena kini semua penghuninya hidup dalam damai dan saling menguatkan.
+> [warmly] Teman-teman, jangan menilai dari penampilan, ya. [tenderly] Ajakan yang tulus membuat kita saling bersahabat.

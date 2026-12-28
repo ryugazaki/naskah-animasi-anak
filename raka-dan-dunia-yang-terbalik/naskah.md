@@ -161,6 +161,6 @@ Keduanya boleh digabung: berkas di `suara/` menggantikan kalimat bernomor sama d
 
 > [warmly] Sejak itu, setiap kali berbeda, mereka bertukar tempat dulu.
 
-**29 · Narator** (lembut, lambat, menutup cerita)
+**29 · Narator** (hangat, langsung kepada penonton, pesannya jelas dan pelan)
 
-> [tenderly] Temanmu belum tentu salah. Mungkin, ia hanya melihat dari sisi yang lain.
+> [warmly] Teman-teman, hargailah pendapat yang berbeda, ya. [tenderly] Mungkin temanmu hanya melihat dari sisi yang lain.

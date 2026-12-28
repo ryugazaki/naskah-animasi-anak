@@ -165,6 +165,6 @@ Keduanya boleh digabung: berkas di `suara/` menggantikan kalimat bernomor sama d
 
 > [warmly] Kini Semi sudah tinggi. Dan Lipa? Setiap hari, ia menjadi apa saja.
 
-**30 · Narator** (lembut, lambat, menutup cerita)
+**30 · Narator** (hangat, langsung kepada penonton, pesannya jelas dan pelan)
 
-> [tenderly] Berubah tidak membuatmu hilang. Kamu tetap kamu, dan kini bisa lebih banyak.
+> [warmly] Teman-teman, jangan takut berubah dan belajar hal baru, ya. [tenderly] Kamu tetap kamu, dan kini bisa lebih banyak.

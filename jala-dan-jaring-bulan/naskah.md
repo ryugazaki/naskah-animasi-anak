@@ -163,6 +163,6 @@ Keduanya boleh digabung: berkas di `suara/` menggantikan kalimat bernomor sama d
 
 > [giggles] Hihi. [joyfully] Ayo, kita mulai lagi!
 
-**30 · Narator** (lembut dan lambat, beri jeda setelah "besok")
+**30 · Narator** (hangat, langsung kepada penonton, pesannya jelas dan pelan)
 
-> [tenderly] Kalau hari ini belum berhasil, cobalah lagi besok. [softly] Bulan pun selalu mulai dari sehelai cahaya.
+> [warmly] Teman-teman, kalau gagal, jangan menyerah, ya. [tenderly] Cobalah lagi besok, seperti bulan yang selalu kembali.

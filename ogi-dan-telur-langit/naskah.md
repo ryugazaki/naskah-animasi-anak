@@ -155,6 +155,6 @@ Keduanya boleh digabung: berkas di `suara/` menggantikan kalimat bernomor sama d
 
 > [warmly] Terima kasih, Ogi. Kamu menepati janjimu.
 
-**28 · Narator** (sangat lembut dan hangat)
+**28 · Narator** (hangat, langsung kepada penonton, pesannya jelas dan pelan)
 
-> [tenderly] Janji kecil yang dijaga sepenuh hati bisa menetaskan keajaiban.
+> [warmly] Teman-teman, kalau sudah berjanji, tepatilah, ya. [tenderly] Janji yang dijaga bisa menetaskan keajaiban.

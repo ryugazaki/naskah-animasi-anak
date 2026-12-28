@@ -151,6 +151,6 @@ Keduanya boleh digabung: berkas di `suara/` menggantikan kalimat bernomor sama d
 
 > [softly] Besok, aku yang membawakan tasmu, Nunu.
 
-**27 · Narator** (sangat lembut dan hangat)
+**27 · Narator** (hangat, langsung kepada penonton, pesannya jelas dan pelan)
 
-> [tenderly] Terima kasih adalah kata yang kecil, tetapi bisa menyalakan hati.
+> [warmly] Teman-teman, jangan lupa berterima kasih, ya. [tenderly] Kata yang kecil itu bisa menyalakan hati penolongmu.

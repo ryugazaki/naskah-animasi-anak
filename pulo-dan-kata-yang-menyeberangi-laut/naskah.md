@@ -165,6 +165,6 @@ Keduanya boleh digabung: berkas di `suara/` menggantikan kalimat bernomor sama d
 
 > [chuckles] Punyamu!
 
-**30 · Narator** (lembut dan lambat; berhenti sebentar sebelum "kata maaf")
+**30 · Narator** (hangat, langsung kepada penonton, pesannya jelas dan pelan)
 
-> [tenderly] Tidak ada laut yang terlalu luas untuk kata maaf.
+> [warmly] Teman-teman, kalau bertengkar, jangan saling menjauh, ya. [tenderly] Beranilah lebih dulu meminta maaf.

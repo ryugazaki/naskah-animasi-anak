@@ -165,6 +165,6 @@ Keduanya boleh digabung: berkas di `suara/` menggantikan kalimat bernomor sama d
 
 > [gently] Pagi pun datang, sedetik demi sedetik. Dan Tito melihat semuanya.
 
-**30 · Narator** (hangat, pesan cerita, sangat pelan)
+**30 · Narator** (hangat, langsung kepada penonton, pesannya jelas dan pelan)
 
-> [warmly] Besok pasti datang. Tetapi hari ini, hanya datang sekali.
+> [warmly] Teman-teman, belajarlah sabar, ya. [tenderly] Nikmati hari ini, karena hari ini hanya datang sekali.

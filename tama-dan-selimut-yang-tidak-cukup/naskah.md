@@ -153,6 +153,6 @@ Keduanya boleh digabung: berkas di `suara/` menggantikan kalimat bernomor sama d
 
 > [warmly] Saat matahari terbit, es di rumput sudah menjadi embun lagi.
 
-**27 · Narator** (lembut dan lambat; berhenti sebentar sebelum "makin hangat")
+**27 · Narator** (hangat, langsung kepada penonton, pesannya jelas dan pelan)
 
-> [tenderly] Kehangatan tidak akan habis dibagi. Makin dibagi, makin hangat.
+> [warmly] Teman-teman, jangan takut berbagi, ya. [tenderly] Kebaikan tidak akan habis. Makin dibagi, makin hangat.
