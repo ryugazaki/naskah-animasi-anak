@@ -73,7 +73,7 @@ Keduanya boleh digabung: berkas di `suara/` menggantikan kalimat bernomor sama d
 
 **10 · Narator** (berbisik; hitungannya pelan, lalu "hilang" ringan dan mengejutkan)
 
-> [whispers] Gita menempel di dinding kayu. Satu, dua, tiga... [playfully] hilang!
+> [whispers] Gita menempel di dinding kayu. Satu. Dua. Tiga. [playfully] Hilang!
 
 **11 · Kudi** (memanggil jauh, lalu mulai cemas)
 
@@ -103,7 +103,7 @@ Keduanya boleh digabung: berkas di `suara/` menggantikan kalimat bernomor sama d
 
 **16 · Narator** (hampir berbisik, sangat pelan, tidak menakutkan)
 
-> [whispers] Di dasar laut, semuanya gelap. Tidak ada lagi warna untuk ditiru.
+> [whispers] Di dasar laut, semuanya... gelap. Tidak ada lagi warna untuk ditiru.
 
 **17 · Gita** (terisak pelan; ini titik paling sedih)
 
@@ -121,7 +121,7 @@ Keduanya boleh digabung: berkas di `suara/` menggantikan kalimat bernomor sama d
 
 **20 · Opa Raja Laut** (sangat lembut, seperti menidurkan)
 
-> [gently] Coba pejamkan matamu. Apa yang paling kamu suka?
+> [gently] Coba, pejamkan matamu. Apa yang paling kamu suka?
 
 ## 10. Warna Gita
 
@@ -155,4 +155,4 @@ Keduanya boleh digabung: berkas di `suara/` menggantikan kalimat bernomor sama d
 
 **27 · Narator** (hangat, langsung kepada penonton, pesannya jelas dan pelan)
 
-> [warmly] Teman-teman, tidak perlu meniru orang lain, ya. [tenderly] Kamu disayangi karena menjadi dirimu sendiri.
+> [warmly] Teman-teman, tidak perlu meniru orang lain ya. [tenderly] Kamu disayangi karena menjadi dirimu sendiri.

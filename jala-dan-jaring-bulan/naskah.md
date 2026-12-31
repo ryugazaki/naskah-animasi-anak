@@ -147,7 +147,7 @@ Keduanya boleh digabung: berkas di `suara/` menggantikan kalimat bernomor sama d
 
 **26 · Narator** (puncak cerita, megah dan takjub)
 
-> [in awe] Lalu, cahaya bulan jatuh tepat di tengah jaringnya, dan seluruh kebun menyala!
+> [in awe] Lalu, cahaya bulan jatuh tepat di tengah jaringnya. Dan seluruh kebun menyala!
 
 **27 · Nenek Bulan** (bangga, hangat)
 
@@ -157,7 +157,7 @@ Keduanya boleh digabung: berkas di `suara/` menggantikan kalimat bernomor sama d
 
 **28 · Narator** (tenang, tidak sedih)
 
-> [softly] Esok paginya, angin lewat, dan jaring itu putus lagi.
+> [softly] Esok paginya, angin lewat. Dan jaring itu putus lagi.
 
 **29 · Jala** (tertawa kecil, ringan)
 
@@ -165,4 +165,4 @@ Keduanya boleh digabung: berkas di `suara/` menggantikan kalimat bernomor sama d
 
 **30 · Narator** (hangat, langsung kepada penonton, pesannya jelas dan pelan)
 
-> [warmly] Teman-teman, kalau gagal, jangan menyerah, ya. [tenderly] Cobalah lagi besok, seperti bulan yang selalu kembali.
+> [warmly] Teman-teman, kalau gagal, jangan menyerah ya. [tenderly] Cobalah lagi besok, seperti bulan yang selalu kembali.

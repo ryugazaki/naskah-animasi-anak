@@ -35,7 +35,7 @@ Keduanya boleh digabung: berkas di `suara/` menggantikan kalimat bernomor sama d
 
 **02 · Narator** (riang, panjangkan syuuur, lalu plok yang lucu)
 
-> [playfully] Juno si badak kecil paling suka berseluncur di lumpur. Syuuur... plok!
+> [playfully] Juno si badak kecil paling suka berseluncur di lumpur. Syuuuuuuuuur! Plok!
 
 **03 · Juno** (bangga, tertawa)
 
@@ -73,7 +73,7 @@ Keduanya boleh digabung: berkas di `suara/` menggantikan kalimat bernomor sama d
 
 **10 · Juno** (bingung dan geli)
 
-> [gasps] Hei! Siapa yang membangun rumah di kepalaku?
+> [gasps] Hei, siapa yang membangun rumah di kepalaku?
 
 **11 · Narator** (menahan tawa)
 
@@ -133,7 +133,7 @@ Keduanya boleh digabung: berkas di `suara/` menggantikan kalimat bernomor sama d
 
 **23 · Juno** (terkejut bahagia)
 
-> [excitedly] Itu aku! Itu waktu aku berseluncur!
+> [excitedly] Itu aku! Itu aku waktu berseluncur!
 
 **24 · Plup** (lembut, seperti membuka rahasia)
 
@@ -161,8 +161,8 @@ Keduanya boleh digabung: berkas di `suara/` menggantikan kalimat bernomor sama d
 
 **29 · Ibu Badak** (geli, sayang)
 
-> [chuckles] Boleh. Asal mandi lagi.
+> [chuckles] Hehe. Boleh. Asal mandi lagi.
 
 **30 · Narator** (hangat, langsung kepada penonton, pesannya jelas dan pelan)
 
-> [warmly] Teman-teman, rajinlah mandi, ya. [tenderly] Kotorannya hanyut, tubuhmu sehat, dan cerita serumu tetap tinggal.
+> [warmly] Teman-teman, rajinlah mandi ya. [tenderly] Kotorannya hanyut, tubuhmu sehat, dan cerita serumu tetap tinggal.
