@@ -85,7 +85,7 @@ Keduanya boleh digabung: berkas di `suara/` menggantikan kalimat bernomor sama d
 
 **13 · Tito** (terengah-engah sambil berlari)
 
-> [breathlessly] Nanti saja! Aku sedang buru-buru!
+> [breathlessly] Nanti saja! Aku sedang terburu-buru!
 
 ## 6. Siput yang menyalip
 
@@ -115,7 +115,7 @@ Keduanya boleh digabung: berkas di `suara/` menggantikan kalimat bernomor sama d
 
 **19 · Jati** (lembut, tidak marah)
 
-> [gently] Sudah. Aku menunggumu, Tito. Tetapi kamu lewat cepat sekali.
+> [gently] Sudah. Aku menunggumu, Tito. Tapi kamu lewat cepat sekali.
 
 **20 · Narator** (iba, sangat pelan)
 
