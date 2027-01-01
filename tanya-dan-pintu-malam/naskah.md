@@ -39,7 +39,7 @@ Keduanya boleh digabung: berkas di `suara/` menggantikan kalimat bernomor sama d
 
 **03 · Narator** (jenaka, melambat di "tanda tanya")
 
-> [playfully] Setiap kali ia penasaran, ekornya melengkung, seperti tanda tanya.
+> [playfully] Setiap ia penasaran, ekornya melengkung, seperti tanda tanya.
 
 **04 · Tanya** (ingin tahu sekali, cepat dan riang)
 
